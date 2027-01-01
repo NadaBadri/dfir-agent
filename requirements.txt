@@ -1,0 +1,9 @@
+# Core runtime dependencies (installed by install.sh into .venv)
+python-evtx>=0.8.1
+lxml>=5.0
+volatility3>=2.26.0
+libewf-python>=20240506; platform_system == "Linux"
+regipy>=6.0
+markdown>=3.5
+bleach>=6.1
+pytest>=8.0

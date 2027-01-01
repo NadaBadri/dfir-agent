@@ -1,0 +1,138 @@
+{
+  "case": {
+    "name": "Demo Incident — Synthetic Multi-Artifact Case",
+    "created_at": "2026-12-28T17:47:28Z",
+    "status": "analyzed"
+  },
+  "generated_at": "2026-12-28T17:51:55Z",
+  "dfir_agent_version": "1.0.0",
+  "notes": "Original evidence files are read-only and were never modified. All derived outputs live in this case directory. Verify hashes before and after transport.",
+  "evidence": [
+    {
+      "id": 1,
+      "ref": "evidence:1",
+      "path": "/tmp/security.evtx",
+      "original_name": null,
+      "kind": "evtx",
+      "subtype": null,
+      "size_bytes": 2166784,
+      "sha256": "5f29a03cf8c1b4bfbd82c4074ccc81ecfe85d7ee15375afc352ed5025c9a4d8d",
+      "status": "completed",
+      "error": null,
+      "acquired_at": "2026-12-28T17:47:28Z",
+      "parsed_at": "2026-12-28T17:47:35Z",
+      "metadata": {},
+      "stats_summary": {}
+    },
+    {
+      "id": 2,
+      "ref": "evidence:2",
+      "path": "/tmp/demo_win.dd",
+      "original_name": null,
+      "kind": "disk",
+      "subtype": "raw",
+      "size_bytes": 94371840,
+      "sha256": "06084e8277b7ba8d2bbaa35ad629f846990e7c61ab615626f49fd1f091dcc2e7",
+      "status": "completed",
+      "error": null,
+      "acquired_at": "2026-12-28T17:47:28Z",
+      "parsed_at": "2026-12-28T17:47:35Z",
+      "metadata": {},
+      "stats_summary": {}
+    },
+    {
+      "id": 3,
+      "ref": "evidence:3",
+      "path": "/tmp/demo.mem",
+      "original_name": null,
+      "kind": "memory",
+      "subtype": "raw",
+      "size_bytes": 524288,
+      "sha256": "9d056111b83540651facf31ad80d6836820f308afc7815825c3d3797d89d041a",
+      "status": "completed_with_warnings",
+      "error": "windows.info.Info: error; windows.pslist.PsList: error; windows.cmdline.CmdLine: error; windows.netscan.NetScan: error; windows.malfind.Malfind: error",
+      "acquired_at": "2026-12-28T17:47:28Z",
+      "parsed_at": "2026-12-28T17:47:37Z",
+      "metadata": {},
+      "stats_summary": {}
+    }
+  ],
+  "counts": {
+    "evidence": 3,
+    "evtx_records": 2261,
+    "memory_processes": 0,
+    "memory_connections": 0,
+    "memory_malfind": 0,
+    "memory_services": 0,
+    "memory_string_hits": 3,
+    "disk_partitions": 1,
+    "disk_files": 35,
+    "registry_entries": 485,
+    "iocs": 617,
+    "findings": 28,
+    "tool_runs": 13,
+    "timeline": 2330
+  },
+  "config": {
+    "home": "/home/nada/.dfir-agent",
+    "model": "deepseek-v4.1-flash",
+    "base_url": "https://opencode.ai/inference/openai/v1",
+    "reasoning_effort": "high",
+    "max_steps": 32,
+    "max_tokens": 8000,
+    "timeout": 300,
+    "temperature": 0.1,
+    "vol_profile": "quick",
+    "vol_timeout": 240,
+    "vol_offline": false,
+    "ewf_keep_cache": false,
+    "max_disk_files": 250000,
+    "max_extract_bytes": 536870912,
+    "max_string_bytes": 0,
+    "api_key_configured": true,
+    "api_key_source": "opencode_credential_store"
+  },
+  "agent": {
+    "ran": true,
+    "error": null,
+    "model": "deepseek-v4.1-flash",
+    "base_url": "https://opencode.ai/inference/openai/v1",
+    "steps": 21,
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 1080565,
+      "completion_tokens": 30715,
+      "total_tokens": 1111280,
+      "cost": 0.02743569,
+      "cost_known": true,
+      "llm_calls": 21,
+      "tool_calls": 70
+    },
+    "duration_ms": 258240,
+    "missing_sections": [],
+    "has_narrative": true
+  },
+  "outputs": {
+    "report.md": {
+      "bytes": 69924,
+      "sha256": "f142621cdcac442c229616f363831177acb291178fce1ea2b2283a61f4708a93"
+    },
+    "agent_report.md": {
+      "bytes": 16714,
+      "sha256": "206e66bc3dd3c93ef3e5f00db6c9e25e5132ffba59226a5a98ae938708da7ebd"
+    },
+    "findings.json": {
+      "bytes": 48443,
+      "sha256": "e015b4dbb6a90c7da9c9112638a664f26c3c5727b0e250ac0a13496a433254d7"
+    },
+    "iocs.json": {
+      "bytes": 601101,
+      "sha256": "46aec679841f16d9899b3a73840c7544fc20a98540dfb0b5deba762a6e1bda3b"
+    },
+    "timeline.csv": {
+      "bytes": 611881,
+      "sha256": "ad5e6cbe5303a1e03ca44d7a60a94aa6e0222771e6c3b8c01bc9223d6d2c1224"
+    }
+  },
+  "transcript": "logs/agent_transcript.json"
+}

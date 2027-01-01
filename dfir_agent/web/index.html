@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="application-name" content="dfir-agent">
+  <meta name="generator" content="dfir-agent">
+  <title>DFIR Agent — Case Console</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <a class="brand" href="#/cases" aria-label="DFIR Agent home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+            <path d="M16 2.5 27 6.5v8.7c0 6.6-4.3 11.6-11 14.3C9.3 26.8 5 21.8 5 15.2V6.5L16 2.5Z" stroke="currentColor" stroke-width="2" fill="rgba(56,189,248,.12)"/>
+            <path d="M10.5 16h3l1.6-4.6 2.3 8 1.4-3.4h2.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>DFIR</strong> Agent <span class="brand-ver" id="version-pill">v—</span></span>
+      </a>
+      <div class="topbar-right">
+        <button class="health-pill" id="health-pill" type="button" title="System status">Connecting…</button>
+        <button class="btn btn-primary btn-sm" id="new-case-btn" type="button">＋ New case</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar" id="sidebar"></aside>
+      <main class="main" id="main">
+        <div class="center-state"><div class="spinner"></div><p>Loading workspace…</p></div>
+      </main>
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

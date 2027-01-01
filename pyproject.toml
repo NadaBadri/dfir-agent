@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfir-agent"
+version = "1.1.0"
+description = "AI-assisted Digital Forensics & Incident Response agent for EVTX, memory and disk images"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "dfir-agent contributors"}]
+dependencies = [
+  "python-evtx>=0.8.1",
+  "lxml>=5.0",
+  "volatility3>=2.26.0",
+  "libewf-python>=20240506; platform_system == 'Linux'",
+  "regipy>=6.0",
+  "markdown>=3.5",
+  "bleach>=6.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+dfir-agent = "dfir_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dfir_agent*"]
+
+[tool.setuptools.package-data]
+dfir_agent = ["data/*.txt", "web/*.html", "web/static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

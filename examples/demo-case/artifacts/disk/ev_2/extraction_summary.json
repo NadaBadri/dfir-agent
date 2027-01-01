@@ -1,0 +1,84 @@
+{
+  "filesystems": [
+    {
+      "slot": "fs",
+      "offset": 0,
+      "fs_type": "Ext4"
+    }
+  ],
+  "extracted_files": [
+    {
+      "file_id": 11,
+      "path": "/Users/alice/NTUSER.DAT",
+      "category": "registry_hive",
+      "extracted_path": "artifacts/disk/ev_2/p0/23_NTUSER.DAT",
+      "size": 786432,
+      "deleted": false,
+      "sha256": "6a38fcea924113963e4931725cc4c2f4f10e1240234cb1867d101a1cd92cd439"
+    },
+    {
+      "file_id": 32,
+      "path": "/Windows/System32/config/SYSTEM",
+      "category": "registry_hive",
+      "extracted_path": "artifacts/disk/ev_2/p0/28_SYSTEM",
+      "size": 11771904,
+      "deleted": false,
+      "sha256": "e178813e4643e8ccf4d1ccc505ddc128041b6135277417b98219dfe3167450c3"
+    },
+    {
+      "file_id": 35,
+      "path": "/Windows/System32/winevt/Logs/Security.evtx",
+      "category": "evtx",
+      "extracted_path": "artifacts/disk/ev_2/p0/31_Security.evtx",
+      "size": 2166784,
+      "deleted": false,
+      "sha256": "5f29a03cf8c1b4bfbd82c4074ccc81ecfe85d7ee15375afc352ed5025c9a4d8d"
+    },
+    {
+      "file_id": 28,
+      "path": "/var/www/html/shell.php",
+      "category": "webshell",
+      "extracted_path": "artifacts/disk/ev_2/p0/46_shell.php",
+      "size": 30,
+      "deleted": false,
+      "sha256": "117ebc6b0e6e413a230f744ec509251d08c7b90ceedd6bfbb6a7ab92858832bd"
+    },
+    {
+      "file_id": 24,
+      "path": "/tmp/drop.sh",
+      "category": "suspicious_script",
+      "extracted_path": "artifacts/disk/ev_2/p0/42_drop.sh",
+      "size": 56,
+      "deleted": false,
+      "sha256": "f298928b7cf6e445c1620ff0d92d8519f2ef7896c1d577b8812099904b4a5ee3"
+    },
+    {
+      "file_id": 16,
+      "path": "/home/alice/.ssh/authorized_keys",
+      "category": "persistence",
+      "extracted_path": "artifacts/disk/ev_2/p0/38_authorized_keys",
+      "size": 62,
+      "deleted": false,
+      "sha256": "5ea374f66d0cc2e6014b67b0afac79b1da08a53f0775e19edfa85c54491ba8a0"
+    },
+    {
+      "file_id": 20,
+      "path": "/etc/cron.d/backup",
+      "category": "persistence",
+      "extracted_path": "artifacts/disk/ev_2/p0/34_backup",
+      "size": 66,
+      "deleted": false,
+      "sha256": "7d30b18ae0d345ee082bfa4fd2e924a669f557048c119693be86c1ff234c8bdd"
+    },
+    {
+      "file_id": 10,
+      "path": "/Users/alice/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup/updater.vbs",
+      "category": "persistence",
+      "extracted_path": "artifacts/disk/ev_2/p0/22_updater.vbs",
+      "size": 79,
+      "deleted": false,
+      "sha256": "19c76d5cb8a13406ece65e4be2479ae683dce7f5640d1806abd01188ce142cdb"
+    }
+  ],
+  "warnings": []
+}

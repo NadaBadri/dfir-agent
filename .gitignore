@@ -1,0 +1,35 @@
+# Python / tooling caches and local environments
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+
+# Runtime case data (the committed example demo is the only exception)
+cases/
+outputs/
+*.db
+*.db-wal
+*.db-shm
+!examples/demo-case/case.db
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large or downloaded fixture data
+tests/fixtures/large/
